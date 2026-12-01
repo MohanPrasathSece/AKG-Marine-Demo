@@ -51,7 +51,7 @@ export function Navbar(): ReactElement {
           <img
             src={AKG_ASSETS.logo.url}
             alt={AKG_ASSETS.logo.alt}
-            className="h-9 w-auto object-contain sm:h-10"
+            className="h-12 w-auto object-contain sm:h-14"
           />
         </Link>
 

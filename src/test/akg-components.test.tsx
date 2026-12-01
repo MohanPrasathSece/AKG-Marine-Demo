@@ -110,7 +110,7 @@ describe("AKG Marine components and verified catalog integrity", () => {
     expect(AKG_ASSETS.logo.url).toBe("/images/akg-marine-logo.png");
     const assetValues: ReadonlyArray<{ readonly url: string; readonly alt: string }> =
       Object.values(AKG_ASSETS);
-    expect(assetValues).toHaveLength(21);
+    expect(assetValues).toHaveLength(18);
     for (const asset of assetValues) {
       expect(asset.url).toMatch(/^\/images\//u);
       expect(asset.alt.length).toBeGreaterThan(0);

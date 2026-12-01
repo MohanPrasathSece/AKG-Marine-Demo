@@ -6,8 +6,7 @@ export interface BrandMediaAsset {
 interface AkgMediaCatalog {
   readonly logo: BrandMediaAsset;
   readonly cargoShipHero: BrandMediaAsset;
-  readonly equipmentMosaicOne: BrandMediaAsset;
-  readonly equipmentMosaicTwo: BrandMediaAsset;
+  readonly shipyardOperations: BrandMediaAsset;
   readonly mainAuxiliaryEngines: BrandMediaAsset;
   readonly mainEngineAlt: BrandMediaAsset;
   readonly auxiliaryEngineAlt: BrandMediaAsset;
@@ -22,8 +21,6 @@ interface AkgMediaCatalog {
   readonly turbochargers: BrandMediaAsset;
   readonly turbochargerParts: BrandMediaAsset;
   readonly marineHardware: BrandMediaAsset;
-  readonly navigationRadar: BrandMediaAsset;
-  readonly greenPurifierHero: BrandMediaAsset;
   readonly dnbCertification: BrandMediaAsset;
 }
 
@@ -36,13 +33,9 @@ export const AKG_ASSETS = {
     url: "/images/cargo-ship-hero.jpg",
     alt: "Commercial cargo vessel operating at sea",
   },
-  equipmentMosaicOne: {
-    url: "/images/slider2.jpg",
-    alt: "Marine diesel auxiliary engines inspected at AKG Marine yard in Alang",
-  },
-  equipmentMosaicTwo: {
-    url: "/images/slider1.jpg",
-    alt: "Marine ship machinery and spare parts inventory at AKG Marine",
+  shipyardOperations: {
+    url: "/images/shipyard-operations.jpg",
+    alt: "Commercial maritime shipyard and port terminal serving global marine exports",
   },
   mainAuxiliaryEngines: {
     url: "/images/main-auxiliary-engines.jpg",
@@ -99,14 +92,6 @@ export const AKG_ASSETS = {
   marineHardware: {
     url: "/images/marine-hardware.jpg",
     alt: "Marine hardware fittings and vessel utility handles",
-  },
-  navigationRadar: {
-    url: "/images/slider3.jpg",
-    alt: "Furuno marine navigation radar display and scanner unit",
-  },
-  greenPurifierHero: {
-    url: "/images/slider4.jpg",
-    alt: "Reconditioned green centrifugal marine oil separator unit",
   },
   dnbCertification: {
     url: "/images/akg-dnb-certification.jpg",

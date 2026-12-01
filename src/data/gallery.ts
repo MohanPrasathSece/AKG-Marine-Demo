@@ -53,7 +53,7 @@ export const GALLERY_PHOTOS: ReadonlyArray<GalleryPhoto> = [
     id: "alang-engine-yard-mosaic",
     title: "Marine Diesel Engines — Alang Yard Inspection",
     category: "Yard & Operations",
-    asset: AKG_ASSETS.equipmentMosaicOne,
+    asset: AKG_ASSETS.cargoShipHero,
     spanClass: "standard",
   },
   {
@@ -61,6 +61,13 @@ export const GALLERY_PHOTOS: ReadonlyArray<GalleryPhoto> = [
     title: "Main & Auxiliary Engine Crankshaft",
     category: "Engines & Spares",
     asset: AKG_ASSETS.engineSpares,
+    spanClass: "standard",
+  },
+  {
+    id: "engine-spares-assemblies",
+    title: "Main & Auxiliary Engine Spare Assemblies",
+    category: "Engines & Spares",
+    asset: AKG_ASSETS.engineSparesAlt,
     spanClass: "standard",
   },
   {
@@ -106,6 +113,13 @@ export const GALLERY_PHOTOS: ReadonlyArray<GalleryPhoto> = [
     spanClass: "tall",
   },
   {
+    id: "governor-actuator-assembly",
+    title: "Marine Hydraulic Speed Governor Assembly",
+    category: "Turbochargers & Governors",
+    asset: AKG_ASSETS.governorParts,
+    spanClass: "standard",
+  },
+  {
     id: "hydraulic-motor-pump-assembly",
     title: "Hydraulic Motor & Pump Assembly",
     category: "Hydraulics & Hardware",
@@ -121,9 +135,9 @@ export const GALLERY_PHOTOS: ReadonlyArray<GalleryPhoto> = [
   },
   {
     id: "mamsa-equipment-showcase",
-    title: "Mamsa Warehouse Machinery Inventory",
+    title: "Commercial Maritime Terminal & Export Operations",
     category: "Yard & Operations",
-    asset: AKG_ASSETS.equipmentMosaicTwo,
+    asset: AKG_ASSETS.shipyardOperations,
     spanClass: "wide",
   },
 ];

@@ -30,8 +30,8 @@ function ProductsIndexPage(): ReactElement {
         eyebrow="Equipment Catalog"
         title="Our Products"
         subtitle="Explore our extensive range of marine machinery and ship spare parts."
-        imageUrl={AKG_ASSETS.equipmentMosaicTwo.url}
-        imageAlt={AKG_ASSETS.equipmentMosaicTwo.alt}
+        imageUrl={AKG_ASSETS.shipyardOperations.url}
+        imageAlt={AKG_ASSETS.shipyardOperations.alt}
       />
 
       {/* Core 8 Equipment Categories Grid */}

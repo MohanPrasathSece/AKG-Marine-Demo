@@ -45,7 +45,6 @@ export const PRODUCT_CATEGORIES: ReadonlyArray<ProductCategory> = [
       AKG_ASSETS.mainAuxiliaryEngines,
       AKG_ASSETS.mainEngineAlt,
       AKG_ASSETS.auxiliaryEngineAlt,
-      AKG_ASSETS.equipmentMosaicOne,
     ],
     verifiedBrands: [
       "Sulzer",
@@ -127,7 +126,6 @@ export const PRODUCT_CATEGORIES: ReadonlyArray<ProductCategory> = [
     galleryImages: [
       AKG_ASSETS.oilPurifiers,
       AKG_ASSETS.oilPurifierParts,
-      AKG_ASSETS.greenPurifierHero,
     ],
     verifiedBrands: [
       "Alfa Laval",
@@ -159,7 +157,7 @@ export const PRODUCT_CATEGORIES: ReadonlyArray<ProductCategory> = [
     overview:
       "We supply marine fresh water generators and plate heat exchangers (PHE) recovered from commercial vessels, supporting onboard freshwater production as well as jacket water, lube oil, and central cooling circuits.",
     primaryImage: AKG_ASSETS.freshWaterGenerators,
-    galleryImages: [AKG_ASSETS.freshWaterGenerators, AKG_ASSETS.equipmentMosaicTwo],
+    galleryImages: [AKG_ASSETS.freshWaterGenerators, AKG_ASSETS.shipyardOperations],
     verifiedBrands: ["Alfa Laval Marine Heat Exchanger", "GEA Marine Heat Exchanger"],
     equipmentScope: [
       "Plate Heat Exchangers (PHE) and individual heat transfer plate packs",
@@ -184,7 +182,7 @@ export const PRODUCT_CATEGORIES: ReadonlyArray<ProductCategory> = [
     overview:
       "AKG Marine stocks and sources marine hydraulic motors and pump assemblies built for high-pressure shipboard applications including deck cranes, winches, steering gear, windlasses, and engine-room transfer systems.",
     primaryImage: AKG_ASSETS.hydraulicMotorsPumps,
-    galleryImages: [AKG_ASSETS.hydraulicMotorsPumps, AKG_ASSETS.equipmentMosaicTwo],
+    galleryImages: [AKG_ASSETS.hydraulicMotorsPumps, AKG_ASSETS.shipyardOperations],
     verifiedBrands: ["Available across major European and Japanese marine hydraulic manufacturers"],
     equipmentScope: [
       "Marine hydraulic motors for winches, windlasses, and deck cranes",
@@ -208,7 +206,6 @@ export const PRODUCT_CATEGORIES: ReadonlyArray<ProductCategory> = [
     galleryImages: [
       AKG_ASSETS.marineGovernors,
       AKG_ASSETS.governorParts,
-      AKG_ASSETS.equipmentMosaicTwo,
     ],
     verifiedBrands: [
       "Woodward (UG8, PSG, PGA series)",
@@ -238,7 +235,6 @@ export const PRODUCT_CATEGORIES: ReadonlyArray<ProductCategory> = [
     galleryImages: [
       AKG_ASSETS.turbochargers,
       AKG_ASSETS.turbochargerParts,
-      AKG_ASSETS.equipmentMosaicTwo,
     ],
     verifiedBrands: ["MAN", "VTR (ABB / BBC VTR)", "Mitsubishi", "Napier"],
     equipmentScope: [
@@ -260,7 +256,7 @@ export const PRODUCT_CATEGORIES: ReadonlyArray<ProductCategory> = [
     overview:
       "Beyond heavy propulsion machinery, AKG Marine supplies practical marine hardware and dock equipment sourced from decommissioned ocean-going vessels—delivering durable corrosion-resistant utility fittings for shipyards and marine contractors.",
     primaryImage: AKG_ASSETS.marineHardware,
-    galleryImages: [AKG_ASSETS.marineHardware, AKG_ASSETS.equipmentMosaicTwo],
+    galleryImages: [AKG_ASSETS.marineHardware, AKG_ASSETS.shipyardOperations],
     verifiedBrands: ["Marine-grade vessel fittings & dock equipment"],
     equipmentScope: [
       "Marine cabin door handles, latches, locks, and knobs",

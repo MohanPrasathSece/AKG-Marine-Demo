@@ -261,8 +261,8 @@ function HomePage(): ReactElement {
             <div className="lg:col-span-6">
               <ImageRevealFrame className="overflow-hidden rounded-2xl border border-slate-200 bg-ice shadow-xs">
                 <img
-                  src={AKG_ASSETS.equipmentMosaicOne.url}
-                  alt={AKG_ASSETS.equipmentMosaicOne.alt}
+                  src={AKG_ASSETS.mainEngineAlt.url}
+                  alt={AKG_ASSETS.mainEngineAlt.alt}
                   loading="lazy"
                   className="aspect-[16/10] w-full object-cover object-center transition-transform duration-700 hover:scale-[1.02]"
                 />
@@ -479,8 +479,8 @@ function HomePage(): ReactElement {
               </p>
               <div className="mt-8 overflow-hidden rounded-xl border border-slate-200 bg-ice">
                 <img
-                  src={AKG_ASSETS.equipmentMosaicTwo.url}
-                  alt={AKG_ASSETS.equipmentMosaicTwo.alt}
+                  src={AKG_ASSETS.shipyardOperations.url}
+                  alt={AKG_ASSETS.shipyardOperations.alt}
                   loading="lazy"
                   className="aspect-[16/10] w-full object-cover object-center"
                 />

@@ -91,8 +91,8 @@ function AboutPage(): ReactElement {
             <ImageRevealFrame className="lg:col-span-6" delay={0.1}>
               <div className="overflow-hidden rounded-2xl border border-slate-200 bg-ice">
                 <img
-                  src={AKG_ASSETS.equipmentMosaicOne.url}
-                  alt={AKG_ASSETS.equipmentMosaicOne.alt}
+                  src={AKG_ASSETS.mainEngineAlt.url}
+                  alt={AKG_ASSETS.mainEngineAlt.alt}
                   className="aspect-[16/10] w-full object-cover object-center"
                 />
               </div>
@@ -108,8 +108,8 @@ function AboutPage(): ReactElement {
             <ImageRevealFrame className="order-2 lg:order-1 lg:col-span-6">
               <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
                 <img
-                  src={AKG_ASSETS.equipmentMosaicTwo.url}
-                  alt={AKG_ASSETS.equipmentMosaicTwo.alt}
+                  src={AKG_ASSETS.shipyardOperations.url}
+                  alt={AKG_ASSETS.shipyardOperations.alt}
                   loading="lazy"
                   className="aspect-[16/10] w-full object-cover object-center"
                 />

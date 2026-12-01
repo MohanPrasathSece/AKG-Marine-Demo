@@ -62,7 +62,7 @@ function GalleryPage(): ReactElement {
 
   useEffect(() => {
     if (activePhotoIndex === null) {
-      return (): void => {};
+      return (): void => { };
     }
     const handleKeyDown = (event: KeyboardEvent): void => {
       if (event.key === "Escape") {
@@ -88,8 +88,8 @@ function GalleryPage(): ReactElement {
         eyebrow="Machinery & Yard Archive"
         title="Marine Equipment Gallery"
         subtitle="Authentic photography of main engines, engine spares, oil purifiers, heat exchangers, governors, turbochargers, and yard stock."
-        imageUrl={AKG_ASSETS.equipmentMosaicOne.url}
-        imageAlt={AKG_ASSETS.equipmentMosaicOne.alt}
+        imageUrl={AKG_ASSETS.shipyardOperations.url}
+        imageAlt={AKG_ASSETS.shipyardOperations.alt}
       />
 
       <section className="bg-white py-16 lg:py-24">
