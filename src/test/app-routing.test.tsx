@@ -2,16 +2,36 @@ import { QueryClient } from "@tanstack/react-query";
 import { createRouter, rootRouteId } from "@tanstack/react-router";
 import { describe, expect, it } from "vitest";
 
+import { PRODUCT_CATEGORIES, resolveCanonicalProductSlug } from "@/data/products";
 import { routeTree } from "@/routeTree.gen";
 
-// Match routes without running loaders or rendering: loaders may need a server or
-// network the test run lacks, and jsdom never loads the stylesheets React waits on.
-describe("App routing", () => {
-  it("matches a page for / instead of falling back to not found", () => {
+describe("AKG Marine multi-page routing", () => {
+  it("matches all core navigation and detail routes instead of falling back to not found", () => {
     const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
 
-    const matches = router.matchRoutes("/");
+    const expectedRoutes = [
+      "/",
+      "/about",
+      "/products",
+      "/gallery",
+      "/blog",
+      "/blog/how-to-increase-lifespan-of-marine-auxiliary-engine",
+      "/contact",
+      ...PRODUCT_CATEGORIES.map((category) => `/products/${category.slug}`),
+      "/product/governors",
+    ];
 
-    expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
+    for (const path of expectedRoutes) {
+      const matches = router.matchRoutes(path);
+      expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
+    }
+  });
+
+  it("resolves canonical and legacy product slugs accurately", () => {
+    expect(resolveCanonicalProductSlug("governors")).toBe("marine-governors");
+    expect(resolveCanonicalProductSlug("turbo-charger")).toBe("turbochargers");
+    expect(resolveCanonicalProductSlug("hydraulic-motor-pump")).toBe("hydraulic-motors-pumps");
+    expect(resolveCanonicalProductSlug("main-auxiliary-engines")).toBe("main-auxiliary-engines");
+    expect(resolveCanonicalProductSlug("unknown-equipment")).toBeNull();
   });
 });
